@@ -26,9 +26,7 @@ I work at [PagerDuty](https://github.com/PagerDuty) on [Rundeck](https://github.
 | **Observability** | Datadog, Prometheus, Grafana, Loki, CloudWatch, Kibana |
 | **Testing** | JUnit, Spock, Jest, Vitest, Vue Test Utils, Playwright, Selenium |
 
-## Experience
-
-### Senior Software Engineer, PagerDuty (2022 to present)
+## What I work on
 
 - **Architecture:** led the architecture and development of a SaaS runtime with plugin loading, autoscaling and external integrations
 - **AI agents:** built an MCP server in TypeScript that lets AI assistants find, validate and run automation jobs, with human confirmation for destructive actions
@@ -37,8 +35,6 @@ I work at [PagerDuty](https://github.com/PagerDuty) on [Rundeck](https://github.
 - **CI/CD:** release path of the SaaS platform on EKS, from container build to Helm and Terraform deployment in CircleCI and Buildkite
 - **Reliability:** performance analysis with Datadog, CloudWatch, Prometheus, Grafana and Loki, on-call and post-incident analysis
 - **Mentoring:** 1-on-1 mentoring and workshops on AWS, Kubernetes and Docker
-
-### Software Engineer, Rundeck, Inc. (2016 to 2022)
 
 ## Open source
 
