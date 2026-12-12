@@ -40,23 +40,6 @@ I work at [PagerDuty](https://github.com/PagerDuty) on [Rundeck](https://github.
 
 ### Software Engineer, Rundeck, Inc. (2016 to 2022)
 
-- **Plugins:** open-source integrations with AWS, Kubernetes, LDAP and Active Directory, HashiCorp Vault, Ansible, Vagrant and Jira, in Groovy, Java, Python, Bash and PowerShell
-- **Core platform:** features and job execution performance in Grails and Groovy
-- **Customer engineering:** moved from support engineer to customer success engineer to core platform developer
-
-### Software Engineer, Variacode (2016 to 2022)
-
-- **Platform:** Kubernetes platform for Spring Boot microservices with Kafka, Consul and GitOps delivery with Flux
-- **Event streaming:** Java and Spring Boot service that transforms Avro-encoded Kafka topics
-- **API security:** ACL-based authorization proxy on AWS API Gateway and Lambda, deployed with CloudFormation
-- **Cloud governance:** multi-account AWS reorganization with Control Tower and Organizations
-
-### Earlier (2004 to 2016)
-
-- **Web applications:** PHP (CodeIgniter, Yii) over MySQL, Oracle and Sybase
-- **Enterprise Java:** J2EE applications with Struts, TopLink and JSF over Oracle
-- **Batch processing:** large-volume data processing for regulatory reporting
-
 ## Open source
 
 - [rundeck/rundeck](https://github.com/rundeck/rundeck): core contributor, 4th of 202 all-time, 982 commits
