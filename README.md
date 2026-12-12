@@ -30,7 +30,7 @@ I work at [PagerDuty](https://github.com/PagerDuty) on [Rundeck](https://github.
 
 ### Senior Software Engineer, PagerDuty (2022 to present)
 
-- **Architecture:** led the architecture and development of Rundeck Agent, a SaaS runtime with plugin loading, autoscaling and external integrations
+- **Architecture:** led the architecture and development of a SaaS runtime with plugin loading, autoscaling and external integrations
 - **AI agents:** built an MCP server in TypeScript that lets AI assistants find, validate and run automation jobs, with human confirmation for destructive actions
 - **AI-assisted development:** wrote the first Claude Code skills and agent workflows in the team's repositories and ran the internal workshop
 - **Core platform:** features across the open-source and Enterprise products, from specification to release, in Java, Groovy, Grails and Vue
